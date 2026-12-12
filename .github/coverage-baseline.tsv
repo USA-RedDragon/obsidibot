@@ -29,8 +29,8 @@ internal/ingest/payload.go	12	12
 internal/ingest/server.go	106	92
 internal/interactions/interactions.go	172	152
 internal/interactions/register.go	22	19
-internal/kills/applier.go	120	88
-internal/kills/feed.go	152	118
+internal/kills/applier.go	120	95
+internal/kills/feed.go	152	119
 internal/kills/rules.go	4	4
 internal/leader/leader.go	46	40
 internal/linkcode/linkcode.go	14	13
